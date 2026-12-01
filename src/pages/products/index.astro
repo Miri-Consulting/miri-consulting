@@ -4,6 +4,7 @@ import NavBar from '../../components/chrome/NavBar.astro';
 import Footer from '../../components/chrome/Footer.astro';
 import RelayLanding from '../../components/products/RelayLanding.astro';
 import RawHtml from '../../components/RawHtml.astro';
+import JsonLdRelay from '../../components/seo/JsonLdRelay.astro';
 import { webflow } from '../../data/site';
 import bodyScriptsHome from '../../partials/body-scripts-home.html?raw';
 import miriUiCss from '../../styles/miri-ui.css?raw';
@@ -26,6 +27,7 @@ const description =
     <style is:global set:html={miriUiCss}></style>
     <style is:global set:html={miriChatCss}></style>
     <style is:global set:html={productsCss}></style>
+    <JsonLdRelay canonicalPath="/products" />
   </Fragment>
   <main class="main-wrapper">
     <NavBar variant="legal" />
